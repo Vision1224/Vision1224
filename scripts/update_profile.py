@@ -73,7 +73,7 @@ def main():
     if not pattern.search(text):
         print("markers not found in README.md", file=sys.stderr)
         return 1
-    new = pattern.sub(f"{START}\n{block}\n{END}", text, count=1)
+    new = pattern.sub(lambda _m: f"{START}\n{block}\n{END}", text, count=1)  # callable: backslashes/group refs stay literal
     if new != text:
         with open(README, "w", encoding="utf-8", newline="\n") as fh:
             fh.write(new)
