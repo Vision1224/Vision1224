@@ -32,16 +32,11 @@ jobs:
         run: python scripts/update_profile.py
       - name: Open or update pull request if README changed
         run: |
-          if git diff --quiet -- README.md; then
-            echo "No changes; no pull request needed."
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -B "$BRANCH"
-          git add README.md
-          git commit -m "chore: refresh verified projects block"
-          git push --force-with-lease origin "$BRANCH"
+          # Non-force only: fast-forwards an existing branch or creates it; fails closed otherwise.
+          bash scripts/push_refresh_branch.sh "$BRANCH"
+          git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null || { echo "No branch; no pull request needed."; exit 0; }
           if gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number' | grep -q .; then
             echo "Pull request already open; branch updated."
           else
