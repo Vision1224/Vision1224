@@ -2,20 +2,20 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/banner-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Damian Valencia, technical support engineer with a software background" width="840">
+  <img src="assets/banner-light.svg" alt="Damian Valencia, technical support engineer with a software background. Remote support, solutions, implementation, customer success. How I work a ticket: reproduce the problem, trace the API calls, check logs and SQL, fix or escalate, automate the repeat." width="840">
 </picture></p>
 
 I reproduce hard customer problems, trace them through APIs, logs and SQL, and automate the repetitive parts. I'm looking for **remote** roles in technical support, solutions, implementation and customer success.
 
 <p align="center">
-  <a href="https://vision1224.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg"><img src="assets/portfolio-light.svg" alt="Portfolio" width="112"></picture></a>
-  <a href="https://www.linkedin.com/in/damian-valencia-280727b6/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" alt="LinkedIn" width="112"></picture></a>
-  <a href="mailto:damianv2420@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" alt="Email me" width="112"></picture></a>
+  <a href="https://vision1224.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg"><img src="assets/portfolio-light.svg" alt="Portfolio" width="100"></picture></a>
+  <a href="https://www.linkedin.com/in/damian-valencia-280727b6/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" alt="LinkedIn" width="100"></picture></a>
+  <a href="mailto:damianv2420@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" alt="Email me" width="100"></picture></a>
 </p>
 
 ## Public tools
 
-Personal projects, each with tests and instructions you can run yourself. The demo data is synthetic.
+The five tools are personal projects, each with tests and instructions you can run yourself. Their demo data is synthetic.
 
 <p align="center">
   <a href="https://github.com/Vision1224/sql-optimizer-toolkit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sql-dark.svg"><img src="assets/sql-light.svg" alt="SQL Optimizer Toolkit: Reads SQL Server execution plans offline, flags costly operators and compares a new plan with a baseline." width="412"></picture></a>
