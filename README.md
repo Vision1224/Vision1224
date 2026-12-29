@@ -19,7 +19,7 @@ I'm looking for **remote** roles in technical support, solutions, implementation
 
 ## Public tools
 
-Personal projects, each with tests and instructions you can run yourself. The sample data is synthetic.
+Personal projects, each with tests and instructions you can run yourself. The demo data is synthetic.
 
 | Project | What it does |
 | --- | --- |
@@ -33,7 +33,7 @@ The [portfolio site](https://vision1224.github.io/) has my full work history.
 
 ## Toolkit
 
-| | |
+| Area | Tools |
 | --- | --- |
 | **Support** | Zendesk, Salesforce, Jira, Confluence, Splunk, New Relic, escalation management |
 | **APIs and code** | REST, SOAP, GraphQL, Python, JavaScript, TypeScript, C#, .NET |
