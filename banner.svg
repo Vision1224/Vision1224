@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="t d">
+  <title id="t">Damian Valencia, technical support engineer</title>
+  <desc id="d">Technical support engineer with a software background: APIs, SQL, Zendesk and automation.</desc>
+  <rect width="1200" height="380" rx="16" fill="#101b24"/>
+  <rect x="1" y="1" width="1198" height="378" rx="15" fill="none" stroke="#2a4150" stroke-width="2"/>
+  <!-- All text is at least 42 units, so it stays 12 px or more when the banner is 350 px wide on a phone. -->
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="64" y="132" font-size="88" font-weight="700" fill="#eef4f1">Damian Valencia</text>
+    <text x="64" y="214" font-size="52" fill="#8de5c8">Technical Support Engineer</text>
+    <text x="64" y="272" font-size="44" fill="#b4c7d1">with a software background</text>
+    <text x="64" y="336" font-size="44" fill="#eef4f1">APIs · SQL · Zendesk · Automation</text>
+  </g>
+</svg>
