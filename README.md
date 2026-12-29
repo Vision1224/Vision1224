@@ -1,49 +1,49 @@
-# Damian Valencia
+<p align="center"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/banner-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Damian Valencia builds AI automation: agents and integrations that do repetitive work, with checks before anything ships. The loop: plan a task in plain words, coding agents build it, tests and a second review verify it, and a person approves what ships." width="840">
+</picture></p>
 
-**I build AI-powered engineering tools that make people and systems more effective.**
+<p align="center">
+  <a href="https://vision1224.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg"><img src="assets/portfolio-light.svg" alt="Portfolio" width="100"></picture></a>
+  <a href="https://www.linkedin.com/in/damian-valencia-280727b6/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" alt="LinkedIn" width="100"></picture></a>
+  <a href="mailto:damianv2420@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" alt="Email me" width="100"></picture></a>
+</p>
 
-Software engineer with 10+ years of experience spanning enterprise software, data integrations, technical support leadership, and automation. Today, I'm building a resource-conscious ecosystem of AI agents and developer tools.
+I'm a software engineer focused on **AI automation**: coding agents, the tooling around them, and the integrations that connect them to real work. Open to **remote** AI automation, integration and solutions roles.
 
-[Portfolio ↗](https://vision1224.github.io/) · [LinkedIn ↗](https://www.linkedin.com/in/damian-valencia-280727b6/) · [Work with me ↗](mailto:damianv2420@gmail.com)
+## AI automation projects
 
-## What I've delivered
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agentcareer-dark.svg"><img src="assets/agentcareer-light.svg" alt="AgentCareer (Private, in development): Job-search automation: finds remote roles, checks them against my rules and builds a resume for each one from my own facts." width="412"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agentterminal-dark.svg"><img src="assets/agentterminal-light.svg" alt="AgentTerminal (Private, working prototype): A Windows workspace for AI coding sessions, with session management, token and cost estimates and Git context." width="412"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cloudrunner-dark.svg"><img src="assets/cloudrunner-light.svg" alt="Cloud Runner (Private, working, being hardened): Runs headless coding agents in separate clones on a cloud machine, under isolated users. The runner never pushes code." width="412"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/webhookrelay-dark.svg"><img src="assets/webhookrelay-light.svg" alt="Webhook Relay (Private, complete): Stores each incoming webhook before acknowledging it, then signs, forwards and retries it. Plumbing for automations." width="412"></picture>
+</p>
 
-| 10+ years in technology | 10+ hours saved per week | 200+ knowledge articles | 4 engineers led |
-| :---: | :---: | :---: | :---: |
-| Software, data and operations | Team workflow automation | Knowledge-base automation | Enterprise technical support |
+These four repositories are private. I'm glad to walk through them.
 
-I've launched AI assistants for two support portals, automated knowledge and operational workflows, developed enterprise data integrations with C# and SSIS, and investigated complex production and API issues. I care about whether automation actually saves time, improves reliability, and makes someone's work easier.
+## Public code
 
-## Building an AI-native engineering ecosystem
+- [Support Engineer Toolkit](https://github.com/Vision1224/support-engineer-toolkit): turns mixed log formats into one stream and hides common secrets.
+- [SQL Optimizer Toolkit](https://github.com/Vision1224/sql-optimizer-toolkit): offline analysis of SQL Server execution plans.
+- [SSIS Package Validator](https://github.com/Vision1224/ssis-package-validator): checks SSIS packages for errors and exposed secrets before deployment.
+- [Data Integration Patterns](https://github.com/Vision1224/data-integration-patterns): ETL with incremental loads, quarantine and crash recovery.
+- [Breach Data Analyzer](https://github.com/Vision1224/breach-data-analyzer): offline statistics for synthetic password-hash data.
+- [Cybersecurity Automation](https://github.com/Vision1224/cybersec-automation): deduplicates and scores synthetic security events into incident reports.
 
-I'm exploring how existing software can become more useful to AI agents without wasting compute, tokens or engineering effort.
+## Experience
 
-| Project | Engineering focus | Status |
-| --- | --- | --- |
-| **AgentTerminal** | Windows AI-native terminal workspace; Claude sessions, usage accounting, CPU/RAM metrics, Git context and CI | Working private prototype |
-| **Multi-agent orchestration** | Rust prototype coordinating six concurrent agents; SQLite outcome tracking and feedback | Personal prototype |
-| **AgentCareer** | Job discovery, factual document preparation and human-reviewed application workflows | In development |
+- At SpyCloud (Support Engineer, Team Lead, February to November 2026): built Claude Code, Python, JavaScript and API-based automation for Zendesk and Confluence, saving 10+ team hours per week and supporting 200+ knowledge articles.
+- Launched AI assistants for two customer support portals.
+- 10+ years in technology across enterprise support, application development, production operations and data integration (SSIS, C#, SQL).
 
-Current development priorities include resource-aware scheduling, reusable CLI/API adapters, automated evaluation and GitHub-based engineering workflows. I prefer extending proven open-source foundations to rebuilding capabilities that already exist. Private projects will be demonstrated with sanitized examples after review.
+## Skills
 
-## My engineering toolkit
+**AI and automation:** Claude Code, Codex, MCP, n8n, Python, PowerShell<br>
+**APIs and code:** REST, SOAP, GraphQL, JavaScript, TypeScript, Node.js, C#, .NET<br>
+**Data:** SQL Server, PostgreSQL, Oracle, SQLite, SSIS, ETL<br>
+**Platform:** Azure, AWS, Docker, Kubernetes, Terraform, Linux, GitHub Actions
 
-| | |
-| --- | --- |
-| **AI & automation** | Claude Code, ChatGPT, Cursor, MCP, n8n, Python, PowerShell |
-| **Software & integrations** | C#, .NET, JavaScript, TypeScript, Node.js, REST, SOAP, GraphQL |
-| **Data engineering** | SQL Server, PostgreSQL, SSIS, SQLite, ETL, query optimization |
-| **Platform & operations** | Azure, AWS, Docker, Kubernetes, Terraform, Linux, GitHub Actions |
-| **Enterprise engineering** | Zendesk, Salesforce, Confluence, Jira, Splunk, Databricks, New Relic |
-
-**Public learning repositories:** [Azure DevOps / AKS / Terraform](https://github.com/Vision1224/azure-devops-aks-kubernetes-terraform-pipeline) · [Docker fundamentals](https://github.com/Vision1224/docker-fundamentals). These are infrastructure practice repositories, not claims of original production deployments.
-
-## Let's work together
-
-I'm available for full-time and contract work in **AI automation, applied AI, platform engineering, software engineering, and technical integrations**.
-
-I can help your team reduce manual operations, connect systems, build internal tools, and deliver measurable automation.
-
-B.S. Computer Science, University of Texas at El Paso · El Paso, Texas
-
-[View my portfolio](https://vision1224.github.io/) · [Contact me](mailto:damianv2420@gmail.com)
+B.S. Computer Science, The University of Texas at El Paso (May 2016)
