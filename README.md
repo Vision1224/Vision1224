@@ -16,10 +16,10 @@ I'm a software engineer focused on **AI automation**: coding agents, the tooling
 ## AI automation projects
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agentcareer-dark.svg"><img src="assets/agentcareer-light.svg" alt="AgentCareer (Private, in development): Job-search automation: finds remote roles, builds each resume from verified facts only, fills the forms and leaves bot-checked ones to me." width="412"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agentcareer-dark.svg"><img src="assets/agentcareer-light.svg" alt="AgentCareer (Private, in development): Job-search automation: finds remote roles, tailors each resume from my own facts, fills the forms and hands me any with a visible CAPTCHA." width="412"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agentterminal-dark.svg"><img src="assets/agentterminal-light.svg" alt="AgentTerminal (Private, working prototype): A Windows workspace for AI coding sessions, with session management, token and cost estimates and Git context." width="412"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cloudrunner-dark.svg"><img src="assets/cloudrunner-light.svg" alt="Cloud Runner (Private, working, being hardened): Runs headless coding agents in separate clones on a cloud machine, under isolated users. Jobs never push code." width="412"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/webhookrelay-dark.svg"><img src="assets/webhookrelay-light.svg" alt="Webhook Relay (Private, complete): Stores each incoming webhook before acknowledging it, then signs, forwards and retries it. The plumbing automations rely on." width="412"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cloudrunner-dark.svg"><img src="assets/cloudrunner-light.svg" alt="Cloud Runner (Private, working, being hardened): Runs headless coding agents in separate clones on a cloud machine, under isolated users. The runner never pushes code." width="412"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/webhookrelay-dark.svg"><img src="assets/webhookrelay-light.svg" alt="Webhook Relay (Private, complete): Stores each incoming webhook before acknowledging it, then signs, forwards and retries it. Plumbing for automations." width="412"></picture>
 </p>
 
 These four repositories are private. I'm glad to walk through them.
