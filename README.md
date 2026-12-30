@@ -22,6 +22,13 @@ I'm a software engineer focused on **AI automation**: coding agents, the tooling
 - [Breach Data Analyzer](https://github.com/Vision1224/breach-data-analyzer): offline statistics for synthetic password-hash data.
 - [Cybersecurity Automation](https://github.com/Vision1224/cybersec-automation): deduplicates and scores synthetic security events into incident reports.
 
+## Open source
+
+Merged into [pylsp-rope](https://github.com/python-rope/pylsp-rope), the Rope refactoring plugin for the Python language server:
+
+- [Optional import organizing (#40)](https://github.com/python-rope/pylsp-rope/pull/40): a setting turns off its "Organize import" action, so a tool such as Ruff can do that job.
+- [Unsaved and deleted files (#41)](https://github.com/python-rope/pylsp-rope/pull/41): an open file that was never saved, or was deleted, no longer stops it offering code actions for your other files.
+
 ## Experience
 
 - At SpyCloud (Support Engineer, Team Lead, February to November 2026): built Claude Code, Python, JavaScript and API-based automation for Zendesk and Confluence, saving 10+ team hours per week and supporting 200+ knowledge articles.
